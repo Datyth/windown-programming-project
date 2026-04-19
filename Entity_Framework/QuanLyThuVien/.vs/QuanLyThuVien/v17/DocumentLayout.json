@@ -1,0 +1,405 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\COURSES\\Window Programming\\FinalProject\\windown-programming-project\\Entity_Framework\\QuanLyThuVien\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CBEC0A19-D489-4C9E-94F9-53D010830700}|QuanLyThuVien\\QuanLyThuVien.csproj|d:\\courses\\window programming\\finalproject\\windown-programming-project\\entity_framework\\quanlythuvien\\quanlythuvien\\db layer\\thuvienmodel.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{CBEC0A19-D489-4C9E-94F9-53D010830700}|QuanLyThuVien\\QuanLyThuVien.csproj|solutionrelative:quanlythuvien\\db layer\\thuvienmodel.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBEC0A19-D489-4C9E-94F9-53D010830700}|QuanLyThuVien\\QuanLyThuVien.csproj|d:\\courses\\window programming\\finalproject\\windown-programming-project\\entity_framework\\quanlythuvien\\quanlythuvien\\bs layer\\blhoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBEC0A19-D489-4C9E-94F9-53D010830700}|QuanLyThuVien\\QuanLyThuVien.csproj|solutionrelative:quanlythuvien\\bs layer\\blhoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBEC0A19-D489-4C9E-94F9-53D010830700}|QuanLyThuVien\\QuanLyThuVien.csproj|d:\\courses\\window programming\\finalproject\\windown-programming-project\\entity_framework\\quanlythuvien\\quanlythuvien\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{CBEC0A19-D489-4C9E-94F9-53D010830700}|QuanLyThuVien\\QuanLyThuVien.csproj|solutionrelative:quanlythuvien\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBEC0A19-D489-4C9E-94F9-53D010830700}|QuanLyThuVien\\QuanLyThuVien.csproj|d:\\courses\\window programming\\finalproject\\windown-programming-project\\entity_framework\\quanlythuvien\\quanlythuvien\\bs layer\\blthongke.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBEC0A19-D489-4C9E-94F9-53D010830700}|QuanLyThuVien\\QuanLyThuVien.csproj|solutionrelative:quanlythuvien\\bs layer\\blthongke.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBEC0A19-D489-4C9E-94F9-53D010830700}|QuanLyThuVien\\QuanLyThuVien.csproj|d:\\courses\\window programming\\finalproject\\windown-programming-project\\entity_framework\\quanlythuvien\\quanlythuvien\\bs layer\\bltheloai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBEC0A19-D489-4C9E-94F9-53D010830700}|QuanLyThuVien\\QuanLyThuVien.csproj|solutionrelative:quanlythuvien\\bs layer\\bltheloai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBEC0A19-D489-4C9E-94F9-53D010830700}|QuanLyThuVien\\QuanLyThuVien.csproj|d:\\courses\\window programming\\finalproject\\windown-programming-project\\entity_framework\\quanlythuvien\\quanlythuvien\\bs layer\\blsach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBEC0A19-D489-4C9E-94F9-53D010830700}|QuanLyThuVien\\QuanLyThuVien.csproj|solutionrelative:quanlythuvien\\bs layer\\blsach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBEC0A19-D489-4C9E-94F9-53D010830700}|QuanLyThuVien\\QuanLyThuVien.csproj|d:\\courses\\window programming\\finalproject\\windown-programming-project\\entity_framework\\quanlythuvien\\quanlythuvien\\bs layer\\blnguoidung.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBEC0A19-D489-4C9E-94F9-53D010830700}|QuanLyThuVien\\QuanLyThuVien.csproj|solutionrelative:quanlythuvien\\bs layer\\blnguoidung.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBEC0A19-D489-4C9E-94F9-53D010830700}|QuanLyThuVien\\QuanLyThuVien.csproj|d:\\courses\\window programming\\finalproject\\windown-programming-project\\entity_framework\\quanlythuvien\\quanlythuvien\\frmquanlysach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBEC0A19-D489-4C9E-94F9-53D010830700}|QuanLyThuVien\\QuanLyThuVien.csproj|solutionrelative:quanlythuvien\\frmquanlysach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBEC0A19-D489-4C9E-94F9-53D010830700}|QuanLyThuVien\\QuanLyThuVien.csproj|d:\\courses\\window programming\\finalproject\\windown-programming-project\\entity_framework\\quanlythuvien\\quanlythuvien\\frmquanlysach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CBEC0A19-D489-4C9E-94F9-53D010830700}|QuanLyThuVien\\QuanLyThuVien.csproj|solutionrelative:quanlythuvien\\frmquanlysach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBEC0A19-D489-4C9E-94F9-53D010830700}|QuanLyThuVien\\QuanLyThuVien.csproj|d:\\courses\\window programming\\finalproject\\windown-programming-project\\entity_framework\\quanlythuvien\\quanlythuvien\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBEC0A19-D489-4C9E-94F9-53D010830700}|QuanLyThuVien\\QuanLyThuVien.csproj|solutionrelative:quanlythuvien\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBEC0A19-D489-4C9E-94F9-53D010830700}|QuanLyThuVien\\QuanLyThuVien.csproj|d:\\courses\\window programming\\finalproject\\windown-programming-project\\entity_framework\\quanlythuvien\\quanlythuvien\\frmuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CBEC0A19-D489-4C9E-94F9-53D010830700}|QuanLyThuVien\\QuanLyThuVien.csproj|solutionrelative:quanlythuvien\\frmuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBEC0A19-D489-4C9E-94F9-53D010830700}|QuanLyThuVien\\QuanLyThuVien.csproj|d:\\courses\\window programming\\finalproject\\windown-programming-project\\entity_framework\\quanlythuvien\\quanlythuvien\\frmthongke.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CBEC0A19-D489-4C9E-94F9-53D010830700}|QuanLyThuVien\\QuanLyThuVien.csproj|solutionrelative:quanlythuvien\\frmthongke.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBEC0A19-D489-4C9E-94F9-53D010830700}|QuanLyThuVien\\QuanLyThuVien.csproj|d:\\courses\\window programming\\finalproject\\windown-programming-project\\entity_framework\\quanlythuvien\\quanlythuvien\\frmdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CBEC0A19-D489-4C9E-94F9-53D010830700}|QuanLyThuVien\\QuanLyThuVien.csproj|solutionrelative:quanlythuvien\\frmdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBEC0A19-D489-4C9E-94F9-53D010830700}|QuanLyThuVien\\QuanLyThuVien.csproj|d:\\courses\\window programming\\finalproject\\windown-programming-project\\entity_framework\\quanlythuvien\\quanlythuvien\\frmdangky.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CBEC0A19-D489-4C9E-94F9-53D010830700}|QuanLyThuVien\\QuanLyThuVien.csproj|solutionrelative:quanlythuvien\\frmdangky.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBEC0A19-D489-4C9E-94F9-53D010830700}|QuanLyThuVien\\QuanLyThuVien.csproj|d:\\courses\\window programming\\finalproject\\windown-programming-project\\entity_framework\\quanlythuvien\\quanlythuvien\\frmthongke.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBEC0A19-D489-4C9E-94F9-53D010830700}|QuanLyThuVien\\QuanLyThuVien.csproj|solutionrelative:quanlythuvien\\frmthongke.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBEC0A19-D489-4C9E-94F9-53D010830700}|QuanLyThuVien\\QuanLyThuVien.csproj|d:\\courses\\window programming\\finalproject\\windown-programming-project\\entity_framework\\quanlythuvien\\quanlythuvien\\frmquanlytheloai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CBEC0A19-D489-4C9E-94F9-53D010830700}|QuanLyThuVien\\QuanLyThuVien.csproj|solutionrelative:quanlythuvien\\frmquanlytheloai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBEC0A19-D489-4C9E-94F9-53D010830700}|QuanLyThuVien\\QuanLyThuVien.csproj|d:\\courses\\window programming\\finalproject\\windown-programming-project\\entity_framework\\quanlythuvien\\quanlythuvien\\frmquanlynguoidung.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CBEC0A19-D489-4C9E-94F9-53D010830700}|QuanLyThuVien\\QuanLyThuVien.csproj|solutionrelative:quanlythuvien\\frmquanlynguoidung.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBEC0A19-D489-4C9E-94F9-53D010830700}|QuanLyThuVien\\QuanLyThuVien.csproj|d:\\courses\\window programming\\finalproject\\windown-programming-project\\entity_framework\\quanlythuvien\\quanlythuvien\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CBEC0A19-D489-4C9E-94F9-53D010830700}|QuanLyThuVien\\QuanLyThuVien.csproj|solutionrelative:quanlythuvien\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBEC0A19-D489-4C9E-94F9-53D010830700}|QuanLyThuVien\\QuanLyThuVien.csproj|d:\\courses\\window programming\\finalproject\\windown-programming-project\\entity_framework\\quanlythuvien\\quanlythuvien\\frminhoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CBEC0A19-D489-4C9E-94F9-53D010830700}|QuanLyThuVien\\QuanLyThuVien.csproj|solutionrelative:quanlythuvien\\frminhoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBEC0A19-D489-4C9E-94F9-53D010830700}|QuanLyThuVien\\QuanLyThuVien.csproj|d:\\courses\\window programming\\finalproject\\windown-programming-project\\entity_framework\\quanlythuvien\\quanlythuvien\\frmquanlynguoidung.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBEC0A19-D489-4C9E-94F9-53D010830700}|QuanLyThuVien\\QuanLyThuVien.csproj|solutionrelative:quanlythuvien\\frmquanlynguoidung.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBEC0A19-D489-4C9E-94F9-53D010830700}|QuanLyThuVien\\QuanLyThuVien.csproj|d:\\courses\\window programming\\finalproject\\windown-programming-project\\entity_framework\\quanlythuvien\\quanlythuvien\\frmquanlytheloai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBEC0A19-D489-4C9E-94F9-53D010830700}|QuanLyThuVien\\QuanLyThuVien.csproj|solutionrelative:quanlythuvien\\frmquanlytheloai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBEC0A19-D489-4C9E-94F9-53D010830700}|QuanLyThuVien\\QuanLyThuVien.csproj|d:\\courses\\window programming\\finalproject\\windown-programming-project\\entity_framework\\quanlythuvien\\quanlythuvien\\frminhoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBEC0A19-D489-4C9E-94F9-53D010830700}|QuanLyThuVien\\QuanLyThuVien.csproj|solutionrelative:quanlythuvien\\frminhoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBEC0A19-D489-4C9E-94F9-53D010830700}|QuanLyThuVien\\QuanLyThuVien.csproj|d:\\courses\\window programming\\finalproject\\windown-programming-project\\entity_framework\\quanlythuvien\\quanlythuvien\\frmdangky.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBEC0A19-D489-4C9E-94F9-53D010830700}|QuanLyThuVien\\QuanLyThuVien.csproj|solutionrelative:quanlythuvien\\frmdangky.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ThuVienModel.edmx [Diagram1]",
+              "DocumentMoniker": "D:\\COURSES\\Window Programming\\FinalProject\\windown-programming-project\\Entity_Framework\\QuanLyThuVien\\QuanLyThuVien\\DB layer\\ThuVienModel.edmx",
+              "RelativeDocumentMoniker": "QuanLyThuVien\\DB layer\\ThuVienModel.edmx",
+              "ToolTip": "D:\\COURSES\\Window Programming\\FinalProject\\windown-programming-project\\Entity_Framework\\QuanLyThuVien\\QuanLyThuVien\\DB layer\\ThuVienModel.edmx [Diagram1]",
+              "RelativeToolTip": "QuanLyThuVien\\DB layer\\ThuVienModel.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2026-04-18T11:00:12.156Z",
+              "EditorCaption": " [Diagram1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BLTheLoai.cs",
+              "DocumentMoniker": "D:\\COURSES\\Window Programming\\FinalProject\\windown-programming-project\\Entity_Framework\\QuanLyThuVien\\QuanLyThuVien\\BS layer\\BLTheLoai.cs",
+              "RelativeDocumentMoniker": "QuanLyThuVien\\BS layer\\BLTheLoai.cs",
+              "ToolTip": "D:\\COURSES\\Window Programming\\FinalProject\\windown-programming-project\\Entity_Framework\\QuanLyThuVien\\QuanLyThuVien\\BS layer\\BLTheLoai.cs",
+              "RelativeToolTip": "QuanLyThuVien\\BS layer\\BLTheLoai.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAA1wBwAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T09:49:37.183Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BLThongKe.cs",
+              "DocumentMoniker": "D:\\COURSES\\Window Programming\\FinalProject\\windown-programming-project\\Entity_Framework\\QuanLyThuVien\\QuanLyThuVien\\BS layer\\BLThongKe.cs",
+              "RelativeDocumentMoniker": "QuanLyThuVien\\BS layer\\BLThongKe.cs",
+              "ToolTip": "D:\\COURSES\\Window Programming\\FinalProject\\windown-programming-project\\Entity_Framework\\QuanLyThuVien\\QuanLyThuVien\\BS layer\\BLThongKe.cs",
+              "RelativeToolTip": "QuanLyThuVien\\BS layer\\BLThongKe.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T10:18:59.929Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "App.config",
+              "DocumentMoniker": "D:\\COURSES\\Window Programming\\FinalProject\\windown-programming-project\\Entity_Framework\\QuanLyThuVien\\QuanLyThuVien\\App.config",
+              "RelativeDocumentMoniker": "QuanLyThuVien\\App.config",
+              "ToolTip": "D:\\COURSES\\Window Programming\\FinalProject\\windown-programming-project\\Entity_Framework\\QuanLyThuVien\\QuanLyThuVien\\App.config",
+              "RelativeToolTip": "QuanLyThuVien\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-04-18T10:31:12.09Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BLHoaDon.cs",
+              "DocumentMoniker": "D:\\COURSES\\Window Programming\\FinalProject\\windown-programming-project\\Entity_Framework\\QuanLyThuVien\\QuanLyThuVien\\BS layer\\BLHoaDon.cs",
+              "RelativeDocumentMoniker": "QuanLyThuVien\\BS layer\\BLHoaDon.cs",
+              "ToolTip": "D:\\COURSES\\Window Programming\\FinalProject\\windown-programming-project\\Entity_Framework\\QuanLyThuVien\\QuanLyThuVien\\BS layer\\BLHoaDon.cs",
+              "RelativeToolTip": "QuanLyThuVien\\BS layer\\BLHoaDon.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T09:40:33.559Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BLSach.cs",
+              "DocumentMoniker": "D:\\COURSES\\Window Programming\\FinalProject\\windown-programming-project\\Entity_Framework\\QuanLyThuVien\\QuanLyThuVien\\BS layer\\BLSach.cs",
+              "RelativeDocumentMoniker": "QuanLyThuVien\\BS layer\\BLSach.cs",
+              "ToolTip": "D:\\COURSES\\Window Programming\\FinalProject\\windown-programming-project\\Entity_Framework\\QuanLyThuVien\\QuanLyThuVien\\BS layer\\BLSach.cs",
+              "RelativeToolTip": "QuanLyThuVien\\BS layer\\BLSach.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAcwF8AAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T09:47:55.544Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BLNguoiDung.cs",
+              "DocumentMoniker": "D:\\COURSES\\Window Programming\\FinalProject\\windown-programming-project\\Entity_Framework\\QuanLyThuVien\\QuanLyThuVien\\BS layer\\BLNguoiDung.cs",
+              "RelativeDocumentMoniker": "QuanLyThuVien\\BS layer\\BLNguoiDung.cs",
+              "ToolTip": "D:\\COURSES\\Window Programming\\FinalProject\\windown-programming-project\\Entity_Framework\\QuanLyThuVien\\QuanLyThuVien\\BS layer\\BLNguoiDung.cs",
+              "RelativeToolTip": "QuanLyThuVien\\BS layer\\BLNguoiDung.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAuwFIAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T09:43:09.828Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FrmQuanLySach.cs",
+              "DocumentMoniker": "D:\\COURSES\\Window Programming\\FinalProject\\windown-programming-project\\Entity_Framework\\QuanLyThuVien\\QuanLyThuVien\\FrmQuanLySach.cs",
+              "RelativeDocumentMoniker": "QuanLyThuVien\\FrmQuanLySach.cs",
+              "ToolTip": "D:\\COURSES\\Window Programming\\FinalProject\\windown-programming-project\\Entity_Framework\\QuanLyThuVien\\QuanLyThuVien\\FrmQuanLySach.cs",
+              "RelativeToolTip": "QuanLyThuVien\\FrmQuanLySach.cs",
+              "ViewState": "AgIAAJoAAAAAAAAAAAAhwBcAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T10:54:14.057Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FrmQuanLySach.cs [Design]",
+              "DocumentMoniker": "D:\\COURSES\\Window Programming\\FinalProject\\windown-programming-project\\Entity_Framework\\QuanLyThuVien\\QuanLyThuVien\\FrmQuanLySach.cs",
+              "RelativeDocumentMoniker": "QuanLyThuVien\\FrmQuanLySach.cs",
+              "ToolTip": "D:\\COURSES\\Window Programming\\FinalProject\\windown-programming-project\\Entity_Framework\\QuanLyThuVien\\QuanLyThuVien\\FrmQuanLySach.cs [Design]",
+              "RelativeToolTip": "QuanLyThuVien\\FrmQuanLySach.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T10:16:39.489Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FrmThongKe.cs [Design]",
+              "DocumentMoniker": "D:\\COURSES\\Window Programming\\FinalProject\\windown-programming-project\\Entity_Framework\\QuanLyThuVien\\QuanLyThuVien\\FrmThongKe.cs",
+              "RelativeDocumentMoniker": "QuanLyThuVien\\FrmThongKe.cs",
+              "ToolTip": "D:\\COURSES\\Window Programming\\FinalProject\\windown-programming-project\\Entity_Framework\\QuanLyThuVien\\QuanLyThuVien\\FrmThongKe.cs [Design]",
+              "RelativeToolTip": "QuanLyThuVien\\FrmThongKe.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T09:52:38.873Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\COURSES\\Window Programming\\FinalProject\\windown-programming-project\\Entity_Framework\\QuanLyThuVien\\QuanLyThuVien\\Program.cs",
+              "RelativeDocumentMoniker": "QuanLyThuVien\\Program.cs",
+              "ToolTip": "D:\\COURSES\\Window Programming\\FinalProject\\windown-programming-project\\Entity_Framework\\QuanLyThuVien\\QuanLyThuVien\\Program.cs",
+              "RelativeToolTip": "QuanLyThuVien\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T10:29:44.669Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FrmDangNhap.cs [Design]",
+              "DocumentMoniker": "D:\\COURSES\\Window Programming\\FinalProject\\windown-programming-project\\Entity_Framework\\QuanLyThuVien\\QuanLyThuVien\\FrmDangNhap.cs",
+              "RelativeDocumentMoniker": "QuanLyThuVien\\FrmDangNhap.cs",
+              "ToolTip": "D:\\COURSES\\Window Programming\\FinalProject\\windown-programming-project\\Entity_Framework\\QuanLyThuVien\\QuanLyThuVien\\FrmDangNhap.cs [Design]",
+              "RelativeToolTip": "QuanLyThuVien\\FrmDangNhap.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T10:07:37.211Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FrmUser.cs [Design]",
+              "DocumentMoniker": "D:\\COURSES\\Window Programming\\FinalProject\\windown-programming-project\\Entity_Framework\\QuanLyThuVien\\QuanLyThuVien\\FrmUser.cs",
+              "RelativeDocumentMoniker": "QuanLyThuVien\\FrmUser.cs",
+              "ToolTip": "D:\\COURSES\\Window Programming\\FinalProject\\windown-programming-project\\Entity_Framework\\QuanLyThuVien\\QuanLyThuVien\\FrmUser.cs [Design]",
+              "RelativeToolTip": "QuanLyThuVien\\FrmUser.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T10:07:46.279Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "FrmDangKy.cs [Design]",
+              "DocumentMoniker": "D:\\COURSES\\Window Programming\\FinalProject\\windown-programming-project\\Entity_Framework\\QuanLyThuVien\\QuanLyThuVien\\FrmDangKy.cs",
+              "RelativeDocumentMoniker": "QuanLyThuVien\\FrmDangKy.cs",
+              "ToolTip": "D:\\COURSES\\Window Programming\\FinalProject\\windown-programming-project\\Entity_Framework\\QuanLyThuVien\\QuanLyThuVien\\FrmDangKy.cs [Design]",
+              "RelativeToolTip": "QuanLyThuVien\\FrmDangKy.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T09:38:30.739Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "FrmThongKe.cs",
+              "DocumentMoniker": "D:\\COURSES\\Window Programming\\FinalProject\\windown-programming-project\\Entity_Framework\\QuanLyThuVien\\QuanLyThuVien\\FrmThongKe.cs",
+              "RelativeDocumentMoniker": "QuanLyThuVien\\FrmThongKe.cs",
+              "ToolTip": "D:\\COURSES\\Window Programming\\FinalProject\\windown-programming-project\\Entity_Framework\\QuanLyThuVien\\QuanLyThuVien\\FrmThongKe.cs",
+              "RelativeToolTip": "QuanLyThuVien\\FrmThongKe.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAcwCIAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T10:18:36.736Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "FrmQuanLyTheLoai.cs [Design]",
+              "DocumentMoniker": "D:\\COURSES\\Window Programming\\FinalProject\\windown-programming-project\\Entity_Framework\\QuanLyThuVien\\QuanLyThuVien\\FrmQuanLyTheLoai.cs",
+              "RelativeDocumentMoniker": "QuanLyThuVien\\FrmQuanLyTheLoai.cs",
+              "ToolTip": "D:\\COURSES\\Window Programming\\FinalProject\\windown-programming-project\\Entity_Framework\\QuanLyThuVien\\QuanLyThuVien\\FrmQuanLyTheLoai.cs [Design]",
+              "RelativeToolTip": "QuanLyThuVien\\FrmQuanLyTheLoai.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T10:15:01.482Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "FrmQuanLyNguoiDung.cs [Design]",
+              "DocumentMoniker": "D:\\COURSES\\Window Programming\\FinalProject\\windown-programming-project\\Entity_Framework\\QuanLyThuVien\\QuanLyThuVien\\FrmQuanLyNguoiDung.cs",
+              "RelativeDocumentMoniker": "QuanLyThuVien\\FrmQuanLyNguoiDung.cs",
+              "ToolTip": "D:\\COURSES\\Window Programming\\FinalProject\\windown-programming-project\\Entity_Framework\\QuanLyThuVien\\QuanLyThuVien\\FrmQuanLyNguoiDung.cs [Design]",
+              "RelativeToolTip": "QuanLyThuVien\\FrmQuanLyNguoiDung.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T10:17:35.287Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "FrmMain.cs [Design]",
+              "DocumentMoniker": "D:\\COURSES\\Window Programming\\FinalProject\\windown-programming-project\\Entity_Framework\\QuanLyThuVien\\QuanLyThuVien\\FrmMain.cs",
+              "RelativeDocumentMoniker": "QuanLyThuVien\\FrmMain.cs",
+              "ToolTip": "D:\\COURSES\\Window Programming\\FinalProject\\windown-programming-project\\Entity_Framework\\QuanLyThuVien\\QuanLyThuVien\\FrmMain.cs [Design]",
+              "RelativeToolTip": "QuanLyThuVien\\FrmMain.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T09:52:36.144Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "FrmInHoaDon.cs [Design]",
+              "DocumentMoniker": "D:\\COURSES\\Window Programming\\FinalProject\\windown-programming-project\\Entity_Framework\\QuanLyThuVien\\QuanLyThuVien\\FrmInHoaDon.cs",
+              "RelativeDocumentMoniker": "QuanLyThuVien\\FrmInHoaDon.cs",
+              "ToolTip": "D:\\COURSES\\Window Programming\\FinalProject\\windown-programming-project\\Entity_Framework\\QuanLyThuVien\\QuanLyThuVien\\FrmInHoaDon.cs [Design]",
+              "RelativeToolTip": "QuanLyThuVien\\FrmInHoaDon.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T09:38:44.035Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "FrmQuanLyNguoiDung.cs",
+              "DocumentMoniker": "D:\\COURSES\\Window Programming\\FinalProject\\windown-programming-project\\Entity_Framework\\QuanLyThuVien\\QuanLyThuVien\\FrmQuanLyNguoiDung.cs",
+              "RelativeDocumentMoniker": "QuanLyThuVien\\FrmQuanLyNguoiDung.cs",
+              "ToolTip": "D:\\COURSES\\Window Programming\\FinalProject\\windown-programming-project\\Entity_Framework\\QuanLyThuVien\\QuanLyThuVien\\FrmQuanLyNguoiDung.cs",
+              "RelativeToolTip": "QuanLyThuVien\\FrmQuanLyNguoiDung.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAADwv0wAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T10:18:00.082Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "FrmQuanLyTheLoai.cs",
+              "DocumentMoniker": "D:\\COURSES\\Window Programming\\FinalProject\\windown-programming-project\\Entity_Framework\\QuanLyThuVien\\QuanLyThuVien\\FrmQuanLyTheLoai.cs",
+              "RelativeDocumentMoniker": "QuanLyThuVien\\FrmQuanLyTheLoai.cs",
+              "ToolTip": "D:\\COURSES\\Window Programming\\FinalProject\\windown-programming-project\\Entity_Framework\\QuanLyThuVien\\QuanLyThuVien\\FrmQuanLyTheLoai.cs",
+              "RelativeToolTip": "QuanLyThuVien\\FrmQuanLyTheLoai.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAgwBYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T10:15:53.131Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "FrmInHoaDon.cs",
+              "DocumentMoniker": "D:\\COURSES\\Window Programming\\FinalProject\\windown-programming-project\\Entity_Framework\\QuanLyThuVien\\QuanLyThuVien\\FrmInHoaDon.cs",
+              "RelativeDocumentMoniker": "QuanLyThuVien\\FrmInHoaDon.cs",
+              "ToolTip": "D:\\COURSES\\Window Programming\\FinalProject\\windown-programming-project\\Entity_Framework\\QuanLyThuVien\\QuanLyThuVien\\FrmInHoaDon.cs",
+              "RelativeToolTip": "QuanLyThuVien\\FrmInHoaDon.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAgwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T09:38:46.755Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "FrmDangKy.cs",
+              "DocumentMoniker": "D:\\COURSES\\Window Programming\\FinalProject\\windown-programming-project\\Entity_Framework\\QuanLyThuVien\\QuanLyThuVien\\FrmDangKy.cs",
+              "RelativeDocumentMoniker": "QuanLyThuVien\\FrmDangKy.cs",
+              "ToolTip": "D:\\COURSES\\Window Programming\\FinalProject\\windown-programming-project\\Entity_Framework\\QuanLyThuVien\\QuanLyThuVien\\FrmDangKy.cs",
+              "RelativeToolTip": "QuanLyThuVien\\FrmDangKy.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T09:38:32.107Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
